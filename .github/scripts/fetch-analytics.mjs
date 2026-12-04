@@ -53,7 +53,7 @@ const analytics = async (dimensions, metrics, extra = {}) => {
   return request(url, { headers: { authorization: `Bearer ${token.access_token}` } });
 };
 
-const daily = await analytics('day', 'views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes,comments,videoThumbnailImpressions,videoThumbnailImpressionsClickRate');
+const daily = await analytics('day', 'views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes,comments');
 const videosReport = await analytics('video', 'views,estimatedMinutesWatched,averageViewPercentage', { sort: '-views', maxResults: '5' });
 const headers = daily.columnHeaders?.map((column) => column.name) ?? [];
 const asRow = (row, names) => Object.fromEntries(names.map((name, index) => [name, row[index]]));
@@ -71,10 +71,10 @@ if (videoIds.length) {
 }
 
 const sum = (key) => dailyRows.reduce((total, row) => total + (Number(row[key]) || 0), 0);
-const impressions = sum('videoThumbnailImpressions');
-const clickRate = impressions
-  ? dailyRows.reduce((total, row) => total + (Number(row.videoThumbnailImpressions) || 0) * (Number(row.videoThumbnailImpressionsClickRate) || 0), 0) / impressions
-  : 0;
+// Thumbnail impression metrics are not supported by reports.query. They require the
+// separate YouTube Reporting API reach report, so do not infer or fabricate CTR.
+const impressions = 0;
+const clickRate = null;
 const snapshot = {
   channelName: 'Brainfile',
   startDate,

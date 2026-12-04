@@ -81,7 +81,7 @@
         set('duration', duration(data.averageViewDuration));
         set('retention', `${(Number(data.averageViewPercentage) || 0).toFixed(1)}%`);
         set('subscribers', number.format(data.subscriberGained || 0));
-        set('ctr', `${((Number(data.impressionsClickRate) || 0) * 100).toFixed(1)}%`);
+        set('ctr', data.impressionsClickRate == null ? 'N/A' : `${(Number(data.impressionsClickRate) * 100).toFixed(1)}%`);
         draw(data.dailyViews || []);
         const tbody = document.getElementById('videos');
         for (const video of data.videos || []) {
