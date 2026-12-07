@@ -1,20 +1,58 @@
 {
   "channelName": "Brainfile",
-  "startDate": "2026-11-06",
-  "endDate": "2026-12-03",
-  "importedAt": "2026-12-04T02:31:39.931Z",
-  "views": 0,
+  "startDate": "2026-11-09",
+  "endDate": "2026-12-06",
+  "importedAt": "2026-12-07T18:54:06.437Z",
+  "views": 10,
   "estimatedMinutesWatched": 0,
-  "averageViewDuration": 0,
-  "averageViewPercentage": 0,
+  "averageViewDuration": 17,
+  "averageViewPercentage": 28.627999999999997,
   "subscriberGained": 0,
   "likes": 0,
-  "comments": 0,
+  "comments": 11,
   "impressions": 0,
   "impressionsClickRate": null,
   "ctr": null,
-  "retention": 0,
+  "retention": 28.627999999999997,
   "subscribers": 0,
-  "dailyViews": [],
-  "videos": []
+  "dailyViews": [
+    {
+      "date": "2026-12-03",
+      "views": 6
+    },
+    {
+      "date": "2026-12-04",
+      "views": 4
+    }
+  ],
+  "videos": [
+    {
+      "id": "xEvhFpXjqV0",
+      "title": "Asking a Cat for Milk #shorts",
+      "views": 5,
+      "estimatedMinutesWatched": 0,
+      "averageViewPercentage": 136.88
+    },
+    {
+      "id": "mGhHoYfFC3M",
+      "title": "Why Familiar Stories Feel True",
+      "views": 3,
+      "estimatedMinutesWatched": 0,
+      "averageViewPercentage": 38.58
+    },
+    {
+      "id": "cgt9l0jwWHM",
+      "title": "The Lost Colony: What the Evidence Actually Says",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewPercentage": 3.95
+    },
+    {
+      "id": "KNH3G3WSSQM",
+      "title": "The Person Swap Most People Miss",
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "averageViewPercentage": 0
+    }
+  ]
 }
