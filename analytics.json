@@ -1,19 +1,19 @@
 {
   "channelName": "Brainfile",
-  "startDate": "2026-11-09",
-  "endDate": "2026-12-06",
-  "importedAt": "2026-12-07T18:54:06.437Z",
-  "views": 10,
+  "startDate": "2026-11-17",
+  "endDate": "2026-12-14",
+  "importedAt": "2026-12-15T01:09:30.412Z",
+  "views": 15,
   "estimatedMinutesWatched": 0,
-  "averageViewDuration": 17,
-  "averageViewPercentage": 28.627999999999997,
+  "averageViewDuration": 11.333333333333334,
+  "averageViewPercentage": 19.08533333333333,
   "subscriberGained": 0,
   "likes": 0,
-  "comments": 11,
+  "comments": 13,
   "impressions": 0,
   "impressionsClickRate": null,
   "ctr": null,
-  "retention": 28.627999999999997,
+  "retention": 19.08533333333333,
   "subscribers": 0,
   "dailyViews": [
     {
@@ -23,9 +23,28 @@
     {
       "date": "2026-12-04",
       "views": 4
+    },
+    {
+      "date": "2026-12-08",
+      "views": 1
+    },
+    {
+      "date": "2026-12-09",
+      "views": 3
+    },
+    {
+      "date": "2026-12-12",
+      "views": 1
     }
   ],
   "videos": [
+    {
+      "id": "mGhHoYfFC3M",
+      "title": "Why Familiar Stories Feel True",
+      "views": 5,
+      "estimatedMinutesWatched": 0,
+      "averageViewPercentage": 38.58
+    },
     {
       "id": "xEvhFpXjqV0",
       "title": "Asking a Cat for Milk #shorts",
@@ -34,23 +53,16 @@
       "averageViewPercentage": 136.88
     },
     {
-      "id": "mGhHoYfFC3M",
-      "title": "Why Familiar Stories Feel True",
-      "views": 3,
+      "id": "uKwyuWXpdvE",
+      "title": "Can a Question Change Your Memory?",
+      "views": 2,
       "estimatedMinutesWatched": 0,
-      "averageViewPercentage": 38.58
-    },
-    {
-      "id": "cgt9l0jwWHM",
-      "title": "The Lost Colony: What the Evidence Actually Says",
-      "views": 1,
-      "estimatedMinutesWatched": 0,
-      "averageViewPercentage": 3.95
+      "averageViewPercentage": 0
     },
     {
       "id": "KNH3G3WSSQM",
       "title": "The Person Swap Most People Miss",
-      "views": 0,
+      "views": 1,
       "estimatedMinutesWatched": 0,
       "averageViewPercentage": 0
     }
