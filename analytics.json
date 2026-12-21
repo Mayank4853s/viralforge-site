@@ -1,19 +1,19 @@
 {
   "channelName": "Brainfile",
-  "startDate": "2026-11-17",
-  "endDate": "2026-12-14",
-  "importedAt": "2026-12-15T01:09:30.412Z",
-  "views": 15,
-  "estimatedMinutesWatched": 0,
-  "averageViewDuration": 11.333333333333334,
-  "averageViewPercentage": 19.08533333333333,
+  "startDate": "2026-11-23",
+  "endDate": "2026-12-20",
+  "importedAt": "2026-12-21T14:43:38.445Z",
+  "views": 29,
+  "estimatedMinutesWatched": 2,
+  "averageViewDuration": 18.79310344827586,
+  "averageViewPercentage": 32.44275862068965,
   "subscriberGained": 0,
-  "likes": 0,
+  "likes": 1,
   "comments": 13,
   "impressions": 0,
   "impressionsClickRate": null,
   "ctr": null,
-  "retention": 19.08533333333333,
+  "retention": 32.44275862068965,
   "subscribers": 0,
   "dailyViews": [
     {
@@ -35,9 +35,35 @@
     {
       "date": "2026-12-12",
       "views": 1
+    },
+    {
+      "date": "2026-12-14",
+      "views": 7
+    },
+    {
+      "date": "2026-12-16",
+      "views": 3
+    },
+    {
+      "date": "2026-12-18",
+      "views": 4
     }
   ],
   "videos": [
+    {
+      "id": "MEGxdk4Vmvc",
+      "title": "Why Familiar Faces Feel Trustworthy",
+      "views": 7,
+      "estimatedMinutesWatched": 0,
+      "averageViewPercentage": 7.19
+    },
+    {
+      "id": "P-2Pd0lxhiU",
+      "title": "Why Familiarity Creates Attraction",
+      "views": 7,
+      "estimatedMinutesWatched": 3,
+      "averageViewPercentage": 77.26
+    },
     {
       "id": "mGhHoYfFC3M",
       "title": "Why Familiar Stories Feel True",
@@ -56,13 +82,6 @@
       "id": "uKwyuWXpdvE",
       "title": "Can a Question Change Your Memory?",
       "views": 2,
-      "estimatedMinutesWatched": 0,
-      "averageViewPercentage": 0
-    },
-    {
-      "id": "KNH3G3WSSQM",
-      "title": "The Person Swap Most People Miss",
-      "views": 1,
       "estimatedMinutesWatched": 0,
       "averageViewPercentage": 0
     }
