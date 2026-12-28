@@ -1,19 +1,19 @@
 {
   "channelName": "Brainfile",
-  "startDate": "2026-11-23",
-  "endDate": "2026-12-20",
-  "importedAt": "2026-12-21T14:43:38.445Z",
-  "views": 29,
+  "startDate": "2026-11-30",
+  "endDate": "2026-12-27",
+  "importedAt": "2026-12-28T15:59:42.092Z",
+  "views": 30,
   "estimatedMinutesWatched": 2,
-  "averageViewDuration": 18.79310344827586,
-  "averageViewPercentage": 32.44275862068965,
+  "averageViewDuration": 18.166666666666668,
+  "averageViewPercentage": 31.36133333333333,
   "subscriberGained": 0,
   "likes": 1,
   "comments": 13,
   "impressions": 0,
   "impressionsClickRate": null,
   "ctr": null,
-  "retention": 32.44275862068965,
+  "retention": 31.36133333333333,
   "subscribers": 0,
   "dailyViews": [
     {
@@ -47,22 +47,26 @@
     {
       "date": "2026-12-18",
       "views": 4
+    },
+    {
+      "date": "2026-12-21",
+      "views": 1
     }
   ],
   "videos": [
+    {
+      "id": "P-2Pd0lxhiU",
+      "title": "Why Familiarity Creates Attraction",
+      "views": 8,
+      "estimatedMinutesWatched": 3,
+      "averageViewPercentage": 77.26
+    },
     {
       "id": "MEGxdk4Vmvc",
       "title": "Why Familiar Faces Feel Trustworthy",
       "views": 7,
       "estimatedMinutesWatched": 0,
       "averageViewPercentage": 7.19
-    },
-    {
-      "id": "P-2Pd0lxhiU",
-      "title": "Why Familiarity Creates Attraction",
-      "views": 7,
-      "estimatedMinutesWatched": 3,
-      "averageViewPercentage": 77.26
     },
     {
       "id": "mGhHoYfFC3M",
